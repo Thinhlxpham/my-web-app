@@ -1,0 +1,48 @@
+git init
+git status
+git log -oneline
+git add index.html
+git status
+git commit -m "Add welcome message to index.html"
+git log
+git branch -c feature/navigation
+git switch feature/navigation
+git add nav.js
+git status
+git commit -m "Add navigation bar functionaliviếty"
+git switch main
+git merge feature/navigation
+git branch -d feature/navigation
+git branch -c feature/footer
+git branch 
+git switch feature/footer
+git switch main
+git merge feature/footer
+git branch -M main
+git remote add origin https://github.com/Thinhlxpham/my-web-app.git
+git push -u origin main
+git branch -c bugfix/typo
+git switch bugfix/typo
+git add index.html
+git commit -m "Change welcome message"
+ git push origin bugfix/typo
+ git revert 
+  git revert -m "Revert footer addition"
+  git log --oneline
+  git branch -c develop
+  git switch develop
+  git branch -c feature/contact
+  git switch feature/contact 
+  git add contact.html
+  git commit -m "Add contact page"
+  git switch develop
+  git merge feature/contact
+  git push origin develop
+  git branch -c hotfix/bug
+  git switch hotfix/bug
+  git add nav.js
+   git commit -m "This bug is fix"
+   git push origin hotfix/bug
+   git switch main 
+   git merge hotfix/bug
+    git pull
